@@ -41,6 +41,8 @@ print(type("21"))
 <class 'bool'>
 <class 'str'>
 ```
+## OPerations, input & type conversions
+
 
 
 
