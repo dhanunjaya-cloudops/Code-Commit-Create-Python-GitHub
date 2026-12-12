@@ -14,7 +14,7 @@ https://colab.research.google.com/drive/1Xk4HRSOGKB_KazbJMOdPlMy8Jv4eSTn9?usp=sh
 # VARIABLES AND DATA TYPES
 1 assigning values
 ```
-__Habit:__ when code confuse you . trace the code line by line and write values in table
+__Habit: when code confuse you . trace the code line by line and write values in table
 ```
 2.Multiple assignment and swap
 
@@ -26,13 +26,21 @@ __Habit:__ when code confuse you . trace the code line by line and write values 
    no hypehn, python read as subtraction
    Age,age both are 2 variables
 ```
-**Good style**: use meaningful, lowercase names with underscores(snake_case):marks_total not mt or x1. camelCase, Pascal_case
+**Good style: use meaningful, lowercase names with underscores(snake_case):marks_total not mt or x1. camelCase, Pascal_case
 ```
 Data types:
   int, float, str, bool
 
-type()
+type(): provides the data type name
+```
+print(type(21))
+print(type(False))
+print(type("21"))
 
+<class 'int'>
+<class 'bool'>
+<class 'str'>
+```
 
 
 
