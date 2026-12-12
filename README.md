@@ -84,7 +84,57 @@ print(type("21"))
     int() on a float
     round() --> round(9.99)  --> 10
     text vs numbers --> "5" + "5"  vs int("5")+ int("5")
-### String: working with texts
+# String: working with texts
+  ## Indexing
+    Stirng is a sequence of charencters. Each one has and INDEX. counting start at 0.
+    Positive index: left start at 0
+    Negative index: right starting at -1
+    word = "PYTHON"
+    word[0] --> P
+    word[1] --> Y
+    word[-1] or word[len(word)-1] --> N
+    len(word)--> Gives number of charecters
+  ## SLICING
+    word[sart:stop:step]
+    word[0:3]
+    word[ : :-1] --> reverse entire text
+    stop index is never included. 
+    Leave start empty= from the beginning, leave stop empty= till the ending
+  ## JOINING TEXT
+    Concatenation --> "" + ""
+    Repetition --> "=" * 3
+  ## STRING METHODS
+    .upper() / .lower()
+    .strip() --> remove spaces at both end
+    .replace(a, b)  --> Replaces a with b
+    .count(x) --> counting x count in the string
+    .find(x) --> index where x first appears (-1 if absent)
+    .title() --> Each work first letter changed as CAPITAL.
+    .isdigit() --> digit validation
+    .isalpha() --> char validation
+    .isalnum() --> char digit validation
+    .startswith("ABC") --> True/False
+    .endswith("*.csv") --> True/False
+
+    split() join()
+
+  ## Strings are immutable
+    not allowed to change any string
+```
+pythontutor.com  --> for code execution visualization (frames, objects)
+```
+
+  ## f-Strings
+    print(f"{name})
+
+Presentaion slide:
+```
+https://docs.google.com/presentation/d/1LgOI1s6z9zNUd0MnhGEMIhFRmZllBYd8zPJ2_Y4vjqw/edit?usp=sharing
+ ```
+worksheet slide: 
+``` 
+https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sharing
+```
 
 
 
