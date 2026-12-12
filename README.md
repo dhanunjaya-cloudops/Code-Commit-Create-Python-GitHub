@@ -1,6 +1,6 @@
 # Code-Commit-Create-Python-GitHub
 
-## PYTHON FOR ABSOLUTE BIGGENERS
+### PYTHON FOR ABSOLUTE BIGGENERS
 ```
 https://colab.research.google.com/drive/1Xk4HRSOGKB_KazbJMOdPlMy8Jv4eSTn9?usp=sharing
 ```
@@ -12,4 +12,5 @@ https://colab.research.google.com/drive/1Xk4HRSOGKB_KazbJMOdPlMy8Jv4eSTn9?usp=sh
 # 6. Errors
 
 
-## VARIABLES AND DATA TYPES
+### VARIABLES AND DATA TYPES
+1
