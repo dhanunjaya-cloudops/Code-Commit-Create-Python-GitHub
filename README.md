@@ -14,7 +14,7 @@ https://colab.research.google.com/drive/1Xk4HRSOGKB_KazbJMOdPlMy8Jv4eSTn9?usp=sh
 # VARIABLES AND DATA TYPES
 1 assigning values
 ```
-**Habit:** when code confuse you . trace the code line by line and write values in table
+__Habit:__ when code confuse you . trace the code line by line and write values in table
 ```
 2.Multiple assignment and swap
 
