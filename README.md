@@ -230,5 +230,54 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
     indexing and slicing work exactly like strings.
     analogy: a train starting at **index 0 **
     `` list = ["a", 12, "banana", True] ``
+    unlike sstrings, lists are mutable: you can chagne them in place
+    sum(), max(),min(), len(), marks.sort(), marks.sort(reverse=True),
+    iterable in loops
+    [expression for item in sequence if condition]
+
+
+  ## Tuples
+    use for fixed data: cooridantes, RGB colours, date of birth.
+    written with round brackets().
+
+  ## Dictionaries
+    Key --> value pairs
+    written in curly braces {key:value}
+    get()  --> used to get the values.if it not available provide output as "None". it deals o/p properly. if default msg provided it will display.
+    item() --> returns list of tuples(each tuple is a key value pair)
+    keys()
+    values()
+
+  ## SET
+    Set keeps only unique values. Duplicates  disappear.
+    Set have no order and no indexing.
+    & in both, | in either, - only in first.
+
+# Function: reusable blocks of code
+    Take input and provide output.
+    def <fn_name>(): -> followed by arguments
+    <fn_name>() Arg1, Arg2 --> calling the function.
+    
+    return() --> send values back
+    function stops as soon as it reached return.
+    docstring:
+    docstring is a string right below the def line that explains what the function does.
+    print(help(<fn_name>))
+
+kubra colab
+```
+https://colab.research.google.com/drive/17GwEmOOLn8then2uM5RDHpyXtEzGpEeX?usp=sharing
+```
+vishal colab
+```
+https://colab.research.google.com/drive/1UE1v2JiAca549tAGeU5LtHM0hQ83_jrv?usp=sharing
+```
+
+
+
+
+
+
+
 
 
