@@ -153,8 +153,11 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
   6. Combining conditions is possible.
   7. one line if/else
       ``` value_if_true if condition else value_if_false ```
+# Loops: repeating work
+  1. for loop tells python to repeat a block of code. Each round is called an **Iteration**.
+  2. range() --> can be used to provide input. ``range(start,stop,step)``
+  3. Loop condition end with **colon** and body is **indented**
 
-# 
 
 
 
