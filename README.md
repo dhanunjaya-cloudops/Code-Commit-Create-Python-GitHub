@@ -69,6 +69,7 @@ print(type("21"))
   ## COMPARISON OPERATORS
     Gives output as BOOL:- True/False
     <, >, == , !=, >=, <=,
+    in --> membership operator
   
   ## Combining conditions 
     and, or , not
@@ -157,8 +158,68 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
   1. for loop tells python to repeat a block of code. Each round is called an **Iteration**.
   2. range() --> can be used to provide input. ``range(start,stop,step)``
   3. Loop condition end with **colon** and body is **indented**
+      ```
+      number = range(3)
+      iterator=iter(number)
 
+      print(next(iterator))
+      print(next(iterator))
+      print(next(iterator))
+      print(next(iterator))
+      output:
+      0
+      1
+      2
+      ---------------------------------------------------------------------------
+      StopIteration                             Traceback (most recent call last)
+      /tmp/ipykernel_1306/1442926169.py in <cell line: 0>()
+            5 print(next(iterator))
+            6 print(next(iterator))
+      ----> 7 print(next(iterator))
 
+      StopIteration: 
+      ```
+    ## Accumulator pattern
+      +=  keep on adding the total value.
+    ## String input to loop
+       ``for i in "python":
+            print(i)```
+    ## countdown
+      count values down ``range(10,0,-1)``
 
+    ## Nested loop.
+      Inner loop runs **completely** for every singel round of outer loop.
+  
+  # WHILE LOOP
+    ``while condition: checks the condition before every round``
 
-   
+  # CONTINUE
+    Skipping the particular iteration loop
+    ```
+    for i in range(1,11):
+      if i ==5:
+        continue
+      print(i)
+    ```  
+  # BREAK
+    ```
+    for i in range(1,11):
+      if i ==5:
+        BREAK
+      print(i)
+    ```
+    ```
+    import random
+    secret = random.randint(1,20)
+    attempts = 0
+    while True:
+      guess = int(input("guess (1-20):"))
+      attempts += 1
+      if guess < secret:
+        print(" Too low!")
+      elif guess > secret:
+        print("too high")
+      else:
+        print(f"Correct {attempts} attempts.")
+        break
+    ```
