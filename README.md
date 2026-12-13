@@ -138,7 +138,7 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
 
 
 # Conditions: making decisions
-  if/else--> Python expects indented block, if condition ends with __ colon __.else runs when conditon is __False.
+  if/else--> Python expects indented block, if condition ends with __colon__.else runs when conditon is __False__.
   ```
   is_raining = False
   if is_raining:
