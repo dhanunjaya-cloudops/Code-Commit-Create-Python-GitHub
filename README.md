@@ -127,15 +127,25 @@ pythontutor.com  --> for code execution visualization (frames, objects)
   ## f-Strings
     print(f"{name})
 
-Presentaion slide:
+## Presentaion slide:
 ```
 https://docs.google.com/presentation/d/1LgOI1s6z9zNUd0MnhGEMIhFRmZllBYd8zPJ2_Y4vjqw/edit?usp=sharing
  ```
-worksheet slide: 
+## worksheet slide: 
 ``` 
 https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sharing
 ```
 
+
+# Conditions: making decisions
+  if/else--> Python expects indented block, if condition ends with __colon.else runs when conditon is __False.
+  ```
+  is_raining = False
+  if is_raining:
+    print("take umbrella")
+  else:
+    print("wear sunglasses")
+  ```
 
 
 
