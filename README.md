@@ -138,7 +138,7 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
 
 
 # Conditions: making decisions
-  if/else--> Python expects indented block, if condition ends with __colon__.else runs when conditon is __False__.
+  1. if/else--> Python expects indented block, if condition ends with __colon__.else runs when conditon is __False__.
   ```
   is_raining = False
   if is_raining:
@@ -146,6 +146,15 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
   else:
     print("wear sunglasses")
   ```
+  2. Nested if possible
+  3. elif
+  4. python checks from top to bottom and condition satisfied runs only that True block. The rest are skipped.
+  5. *ORDER MATTERTS* With elif, only the first **True** branch runs. Put the strictest(Highest) condition first.
+  6. Combining conditions is possible.
+  7. one line if/else
+      ``` value_if_true if condition else value_if_false ```
+
+# 
 
 
 
