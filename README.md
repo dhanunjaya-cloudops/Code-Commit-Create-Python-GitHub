@@ -267,6 +267,8 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
 kubra colab
 ```
 https://colab.research.google.com/drive/17GwEmOOLn8then2uM5RDHpyXtEzGpEeX?usp=sharing
+
+https://docs.google.com/presentation/d/1LgOI1s6z9zNUd0MnhGEMIhFRmZllBYd8zPJ2_Y4vjqw/edit?usp=sharing
 ```
 vishal colab
 ```
