@@ -223,5 +223,12 @@ https://colab.research.google.com/drive/1STC7TkVoO6WWPRKODbrEN6Jzf4NscZ1I?usp=sh
         print(f"Correct {attempts} attempts.")
         break
     ```
+# Colletions: storing many values
+  ## Lists:
+    Lists are used to store multiple items in a single variable.
+    any types it can hold, even mixed.
+    indexing and slicing work exactly like strings.
+    analogy: a train starting at **index 0 **
+    `` list = ["a", 12, "banana", True] ``
 
-    
+
